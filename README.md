@@ -1,9 +1,23 @@
-# Employee Dashboard Backend
+# 🚀 Employee Dashboard Backend
 
-This is the backend service for the Employee Dashboard application.
-Built using Spring Boot, it provides REST APIs to manage employee data.
+This is the backend service for the **Employee Dashboard Application**.  
+Built using Spring Boot, it provides REST APIs to manage employee data with full CRUD functionality.
 
 ---
+
+## 🛠 Tech Stack
+
+- Java
+- Spring Boot
+- Spring Data JPA
+- MySQL
+- Maven
+- Docker (for database)
+- VPS Deployment
+
+---
+
+## 📁 Project Structure
 
 ## 🚀 Tech Stack
 
@@ -37,7 +51,7 @@ git clone https://github.com/dprachi-cloud/employee_dashboard_backend.git
 
 Update `application.properties`:
 
-spring.datasource.url=jdbc:mysql://localhost:3306/employee_db  
+spring.datasource.url=jdbc:mysql://localhost:3306/emp_data
 spring.datasource.username=root
 spring.datasource.password=root  
 
